@@ -1,0 +1,21 @@
+body {
+    text-align: center;
+    background: #0f172a;
+    color: white;
+    font-family: Arial;
+}
+
+.menu button {
+    margin: 5px;
+    padding: 10px;
+}
+
+.game {
+    display: none;
+    margin-top: 20px;
+}
+
+canvas {
+    background: black;
+}
+

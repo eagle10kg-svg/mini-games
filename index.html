@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+<meta charset="UTF-8">
+<title>Mini Games</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🎮 Mini Games</h1>
+
+<div class="menu">
+    <button onclick="showGame('snake')">🐍 Жылан</button>
+    <button onclick="showGame('guess')">🔢 Сан тап</button>
+    <button onclick="showGame('rps')">✊ Таш-Кайчы-Барак</button>
+    <button onclick="showGame('click')">⚡ Гонка</button>
+</div>
+
+<!-- SNAKE -->
+<div id="snake" class="game">
+    <canvas id="snakeCanvas" width="300" height="300"></canvas>
+</div>
+
+<!-- GUESS -->
+<div id="guess" class="game">
+    <p>1ден 10го чейин сан тап</p>
+    <input id="guessInput">
+    <button onclick="checkGuess()">Текшер</button>
+    <p id="guessResult"></p>
+</div>
+
+<!-- RPS -->
+<div id="rps" class="game">
+    <button onclick="play('rock')">✊</button>
+    <button onclick="play('scissors')">✌️</button>
+    <button onclick="play('paper')">🖐</button>
+    <p id="rpsResult"></p>
+</div>
+
+<!-- CLICK -->
+<div id="click" class="game">
+    <p>10 секундда канча басасың?</p>
+    <button onclick="startClickGame()">Башта</button>
+    <h2 id="clickScore">0</h2>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
